@@ -376,7 +376,9 @@ seine eigenen Notizen dazu nur etwa einen Tag.
 - **Im Bericht angeben:** deine Tester-ID (`KW-XXXX-XXXX`) und die Quittung (`KWR-XXXX-XXXX`). Die
   Tester-ID bleibt gleich und verbindet so deine Berichte.
 
-Security problems: please report them privately, not as a public issue.
+**Security problems:** please report them privately, not as a public issue, with GitHub's
+[private report form](https://github.com/saeckl/kittiwake/security/advisories/new). Only the maintainer sees it.
+You need a GitHub account.
 
 ## How it works, in short
 
