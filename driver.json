@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "name": "c109-nan5e4q60",
+  "source_commit": "d009891622add0dabe6dc5e40b7c398025c736a6",
+  "module_version": "2.0.0",
+  "other_cflags": "-Wframe-larger-than=1024 -ffile-prefix-map=@SRCROOT@=.",
+  "released_kext": {
+    "uuid": "94217E92-4E99-3023-A72A-2F2A34E972D7",
+    "executable_sha256": "33af4a86cc14d3432abe7ff21f32680e9c0353658ad26d1f573f0fc90d0a91bc"
+  }
+}

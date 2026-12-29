@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 320" width="1024" height="320">
+  <title>Kittiwake – Wortmarke</title>
+  <rect width="1024" height="320" rx="40" fill="#FFFFFF"/>
+  <circle cx="160" cy="160" r="118" fill="#0A2F4A"/>
+  <path d="M86 150 Q123 104 160 160 Q197 104 234 150" fill="none" stroke="#FFFFFF"
+        stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M86 150 L92 143" stroke="#111417" stroke-width="16" stroke-linecap="round"/>
+  <path d="M234 150 L228 143" stroke="#111417" stroke-width="16" stroke-linecap="round"/>
+  <path d="M120 200 Q160 166 200 200" fill="none" stroke="#F7D867" stroke-width="12" stroke-linecap="round"/>
+  <path d="M138 218 Q160 200 182 218" fill="none" stroke="#F2C200" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="160" cy="236" r="8" fill="#F2C200"/>
+  <text x="318" y="182" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700"
+        font-size="118" fill="#0A2F4A" letter-spacing="-2">Kittiwake</text>
+  <text x="322" y="240" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400"
+        font-size="34" fill="#5A6B78" letter-spacing="3">wireless driver for macOS</text>
+</svg>
