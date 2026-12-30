@@ -407,7 +407,9 @@ What we want to work on, roughly in this order. None of it is finished, and ther
    data, but not reliably; see [the research notes](docs/RESEARCH.md)
 4. Faster and more reliable reconnecting after Wi-Fi was switched off and on: report a network
    search as finished only when it is, take over a new Wi-Fi address without restarting the card,
-   and sign off from the router before switching off
+   and sign off from the router before switching off. Two things seen when joining belong here too:
+   macOS sometimes asks again for the password of a known network, and the Mac sometimes picks
+   2.4 GHz although 5 GHz is in range
 5. Sidecar: connect at the first try, a smooth picture, and Sidecar with a cable
 6. AirPlay: a smooth picture
 7. More Apple devices at once: list and serve as many as a Mac does
