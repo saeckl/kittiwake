@@ -405,17 +405,20 @@ What we want to work on, roughly in this order. None of it is finished, and ther
 2. macOS Golden Gate: Wi-Fi and AirDrop there too. The driver has not been tried on it yet
 3. AirDrop with the router on channels such as 104, by way of channel 6. First trials moved some
    data, but not reliably; see [the research notes](docs/RESEARCH.md)
-4. Sidecar: connect at the first try, a smooth picture, and Sidecar with a cable
-5. AirPlay: a smooth picture
-6. More Apple devices at once: list and serve as many as a Mac does
-7. Keep Wi-Fi connected without a device restart when the Mac moves to another access point
+4. Faster and more reliable reconnecting after Wi-Fi was switched off and on: report a network
+   search as finished only when it is, take over a new Wi-Fi address without restarting the card,
+   and sign off from the router before switching off
+5. Sidecar: connect at the first try, a smooth picture, and Sidecar with a cable
+6. AirPlay: a smooth picture
+7. More Apple devices at once: list and serve as many as a Mac does
+8. Keep Wi-Fi connected without a device restart when the Mac moves to another access point
    after AirDrop
-8. Faster sending with A-MPDU aggregation
-9. Start at boot without the failed first attempt
-10. Continuity Camera, Universal Clipboard and Universal Control
-11. AirDrop and Sidecar: prove them in the USA, and more router channels
-12. Other cards: AX210 and BE202 first
-13. Later: Wi-Fi 7, 6 GHz and WPA3
+9. Faster sending with A-MPDU aggregation
+10. Start at boot without the failed first attempt
+11. Continuity Camera, Universal Clipboard and Universal Control
+12. AirDrop and Sidecar: prove them in the USA, and more router channels
+13. Other cards: AX210 and BE202 first
+14. Later: Wi-Fi 7, 6 GHz and WPA3
 
 ## Credits
 
