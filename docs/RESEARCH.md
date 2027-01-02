@@ -126,6 +126,9 @@ there beside a router on 104.
 - A real Mac connected to an access point on 149 still planned AWDL only on 44 and 6 and put the
   Sidecar picture on 44. We saw no AWDL frame on 149 at all.
 
+*Open.* These runs were made mostly with an iPad. Older captures show an iPhone naming 149 in up to three windows,
+and in five while its own network was on 149. A test series for the iPhone: [channel-149/PLAN.md](channel-149/PLAN.md).
+
 ## 6. A hotspot and NAN at the same time
 
 The idea: beside a router on a radar channel, open our own small network on 149 and let the iPad
